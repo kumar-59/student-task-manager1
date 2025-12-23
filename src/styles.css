@@ -1,0 +1,119 @@
+/* Reset & basic styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  padding: 0;
+}
+
+div {
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  background-color: #4a90e2;
+  color: white;
+  padding: 20px 0;
+  border-radius: 0 0 10px 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+/* Form styling */
+form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+input[type="text"], input[type="date"], select {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  background-color: #4a90e2;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #357ab8;
+}
+
+/* Filter buttons */
+div > button {
+  background-color: #e2e2e2;
+  color: #333;
+}
+
+div > button:hover {
+  background-color: #d0d0d0;
+}
+
+/* Task list */
+ul {
+  list-style: none;
+  padding: 0;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+li {
+  background-color: white;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+li span {
+  flex: 1;
+  margin-left: 10px;
+}
+
+li span.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Priority & due date styling */
+.task-info {
+  font-size: 0.85rem;
+  color: #555;
+  margin-right: 10px;
+}
+
+/* Responsive */
+@media(max-width: 600px) {
+  form {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  li button {
+    margin-top: 5px;
+  }
+}
